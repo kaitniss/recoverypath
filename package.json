@@ -1,0 +1,16 @@
+{
+  "name": "recoverypath",
+  "version": "1.0.0",
+  "description": "Prototype UI for multi-substance recovery tracking and risk alerts",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo 'No tests specified' && exit 0"
+  },
+  "keywords": [
+    "recovery",
+    "substance",
+    "pwa"
+  ],
+  "author": "",
+  "license": "MIT"
+}
